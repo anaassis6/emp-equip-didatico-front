@@ -1,7 +1,7 @@
 "use strict";
 
 //const API_URL = "http://localhost:3000";
-const API_URL = "https://backend-equip-aula.onrender.com";
+const API_URL = "https://emp-equip-didatico-back.onrender.com";
 
 document.addEventListener("DOMContentLoaded", () => {
   const params = new URLSearchParams(window.location.search);
